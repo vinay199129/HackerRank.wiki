@@ -1,2 +1,2 @@
 Welcome to the HackerRank wiki!
- Hi There.
+ Hi Vinay.
